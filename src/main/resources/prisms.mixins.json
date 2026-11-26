@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.jkg_cpu.prisms.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"ExampleMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
